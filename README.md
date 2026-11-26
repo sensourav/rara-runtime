@@ -17,7 +17,7 @@ The app bundles its runtime. Start with “I am happy today” and select **Pred
 
 ## Development
 
-This repository hosts the desktop demo and its documentation. Development and training take place in the private [Rara repository](https://github.com/sensourav/Rara).
+This repository hosts the desktop demo and its documentation. Development and training take place in the [Rara repository](https://github.com/sensourav/Rara).
 
 The next hardware milestone is offline inference on ESP32-S3. Conversational features and small language models are longer-term areas of exploration.
 
