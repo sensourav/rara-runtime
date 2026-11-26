@@ -1,6 +1,6 @@
 # Rara Runtime v0.1 Preview
 
-> **Release status:** Draft preview. This is an experimental, pre-release build and is not a production release.
+> **Release status:** Published pre-release. This is an experimental preview build and is not a production release.
 
 Rara is an experimental text emotion classifier. The desktop app lets you enter a sentence and see a predicted fine-grained emotion alongside its broader emotion group. Prediction runs locally on your computer, so the app can be used offline after download. No Python installation, GitHub account, or access to the development repository is required to run the packaged app.
 
